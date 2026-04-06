@@ -1,0 +1,190 @@
+/* FieldOS Complete Color Palette & Design System */
+/* Extracted from FieldOS dashboard design */
+
+:root {
+  /* Primary Colors - FieldOS Blue */
+  --fieldos-primary: #2563eb; /* Bright blue */
+  --fieldos-primary-dark: #1e40af; /* Darker blue for hover */
+  --fieldos-primary-light: #3b82f6; /* Lighter blue */
+  --fieldos-primary-lighter: #60a5fa; /* Even lighter */
+  --fieldos-primary-lightest: #dbeafe; /* Very light background */
+
+  /* Sidebar Colors */
+  --fieldos-sidebar-bg: #f3f4f6; /* Light gray sidebar */
+  --fieldos-sidebar-text: #111827; /* Dark text on sidebar */
+  --fieldos-sidebar-text-muted: #6b7280; /* Muted text on sidebar */
+  --fieldos-sidebar-border: #e5e7eb; /* Subtle borders */
+  --fieldos-sidebar-hover: #e5e7eb; /* Hover state */
+  --fieldos-sidebar-active: #eff6ff; /* Active item background */
+
+  /* Main Content Area */
+  --fieldos-bg-main: #ffffff; /* White background */
+  --fieldos-bg-secondary: #f9fafb; /* Very light gray */
+  --fieldos-bg-tertiary: #f3f4f6; /* Light gray */
+
+  /* Text Colors */
+  --fieldos-text-primary: #111827; /* Dark text */
+  --fieldos-text-secondary: #6b7280; /* Muted gray text */
+  --fieldos-text-tertiary: #9ca3af; /* Very muted gray */
+  --fieldos-text-light: #d1d5db; /* Light gray text */
+
+  /* Border Colors */
+  --fieldos-border-light: #e5e7eb; /* Light border */
+  --fieldos-border: #d1d5db; /* Default border */
+  --fieldos-border-dark: #9ca3af; /* Dark border */
+
+  /* Card & Surface Colors */
+  --fieldos-card-bg: #ffffff; /* White card */
+  --fieldos-card-border: #e5e7eb; /* Card border */
+  --fieldos-card-hover: #f9fafb; /* Hover state */
+  --fieldos-card-shadow: 0 1px 3px rgba(0, 0, 0, 0.1); /* Subtle shadow */
+
+  /* Status Colors */
+  --fieldos-success: #10b981; /* Green for success */
+  --fieldos-success-light: #d1fae5; /* Light green */
+  --fieldos-warning: #f59e0b; /* Amber for warning */
+  --fieldos-warning-light: #fef3c7; /* Light amber */
+  --fieldos-danger: #ef4444; /* Red for danger */
+  --fieldos-danger-light: #fee2e2; /* Light red */
+  --fieldos-info: #3b82f6; /* Blue for info */
+  --fieldos-info-light: #dbeafe; /* Light blue */
+
+  /* Accent Colors */
+  --fieldos-accent-cyan: #06b6d4; /* Cyan accent */
+  --fieldos-accent-cyan-light: #cffafe; /* Light cyan */
+  --fieldos-accent-purple: #8b5cf6; /* Purple accent */
+  --fieldos-accent-purple-light: #ede9fe; /* Light purple */
+  --fieldos-accent-pink: #ec4899; /* Pink accent */
+  --fieldos-accent-pink-light: #fce7f3; /* Light pink */
+
+  /* Neutral Colors */
+  --fieldos-gray-50: #f9fafb;
+  --fieldos-gray-100: #f3f4f6;
+  --fieldos-gray-200: #e5e7eb;
+  --fieldos-gray-300: #d1d5db;
+  --fieldos-gray-400: #9ca3af;
+  --fieldos-gray-500: #6b7280;
+  --fieldos-gray-600: #4b5563;
+  --fieldos-gray-700: #374151;
+  --fieldos-gray-800: #1f2937;
+  --fieldos-gray-900: #111827;
+
+  /* Typography */
+  --fieldos-font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen', 'Ubuntu', 'Cantarell', sans-serif;
+  --fieldos-font-mono: 'SF Mono', Monaco, 'Cascadia Code', 'Roboto Mono', Consolas, monospace;
+
+  /* Font Sizes */
+  --fieldos-text-xs: 12px;
+  --fieldos-text-sm: 13px;
+  --fieldos-text-base: 14px;
+  --fieldos-text-lg: 16px;
+  --fieldos-text-xl: 18px;
+  --fieldos-text-2xl: 20px;
+  --fieldos-text-3xl: 24px;
+  --fieldos-text-4xl: 32px;
+
+  /* Font Weights */
+  --fieldos-font-normal: 400;
+  --fieldos-font-medium: 500;
+  --fieldos-font-semibold: 600;
+  --fieldos-font-bold: 700;
+
+  /* Line Heights */
+  --fieldos-leading-tight: 1.25;
+  --fieldos-leading-snug: 1.375;
+  --fieldos-leading-normal: 1.5;
+  --fieldos-leading-relaxed: 1.625;
+  --fieldos-leading-loose: 1.75;
+
+  /* Spacing */
+  --fieldos-space-0: 0;
+  --fieldos-space-1: 4px;
+  --fieldos-space-2: 8px;
+  --fieldos-space-3: 12px;
+  --fieldos-space-4: 16px;
+  --fieldos-space-5: 20px;
+  --fieldos-space-6: 24px;
+  --fieldos-space-8: 32px;
+  --fieldos-space-10: 40px;
+  --fieldos-space-12: 48px;
+
+  /* Border Radius */
+  --fieldos-radius-sm: 4px;
+  --fieldos-radius-md: 6px;
+  --fieldos-radius-lg: 8px;
+  --fieldos-radius-xl: 12px;
+  --fieldos-radius-2xl: 16px;
+  --fieldos-radius-full: 9999px;
+
+  /* Shadows */
+  --fieldos-shadow-xs: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+  --fieldos-shadow-sm: 0 1px 3px 0 rgba(0, 0, 0, 0.1), 0 1px 2px 0 rgba(0, 0, 0, 0.06);
+  --fieldos-shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+  --fieldos-shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+  --fieldos-shadow-xl: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+
+  /* Transitions */
+  --fieldos-transition-fast: 150ms cubic-bezier(0.4, 0, 0.2, 1);
+  --fieldos-transition-base: 200ms cubic-bezier(0.4, 0, 0.2, 1);
+  --fieldos-transition-slow: 300ms cubic-bezier(0.4, 0, 0.2, 1);
+
+  /* Z-Index */
+  --fieldos-z-dropdown: 1000;
+  --fieldos-z-sticky: 1020;
+  --fieldos-z-fixed: 1030;
+  --fieldos-z-modal-backdrop: 1040;
+  --fieldos-z-modal: 1050;
+  --fieldos-z-popover: 1060;
+  --fieldos-z-tooltip: 1070;
+}
+
+/* Default styling for common elements using FieldOS colors */
+body {
+  font-family: var(--fieldos-font-family);
+  color: var(--fieldos-text-primary);
+  background-color: var(--fieldos-bg-main);
+}
+
+/* Input styling */
+input, textarea, select {
+  font-family: var(--fieldos-font-family);
+  border: 1px solid var(--fieldos-border-light);
+  border-radius: var(--fieldos-radius-lg);
+  padding: var(--fieldos-space-2) var(--fieldos-space-3);
+  color: var(--fieldos-text-primary);
+  background-color: var(--fieldos-bg-main);
+  transition: border-color var(--fieldos-transition-fast), box-shadow var(--fieldos-transition-fast);
+}
+
+input:focus, textarea:focus, select:focus {
+  outline: none;
+  border-color: var(--fieldos-primary);
+  box-shadow: 0 0 0 3px var(--fieldos-primary-lightest);
+}
+
+/* Button styling */
+button {
+  font-family: var(--fieldos-font-family);
+  border-radius: var(--fieldos-radius-lg);
+  transition: all var(--fieldos-transition-base);
+  font-weight: var(--fieldos-font-medium);
+}
+
+button:hover {
+  opacity: 0.9;
+}
+
+button:active {
+  transform: scale(0.98);
+}
+
+/* Link styling */
+a {
+  color: var(--fieldos-primary);
+  text-decoration: none;
+  transition: color var(--fieldos-transition-fast);
+}
+
+a:hover {
+  color: var(--fieldos-primary-dark);
+}
